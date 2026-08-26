@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>CRUD de Usuarios</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-900 text-slate-100 font-sans p-6 min-h-screen">
+  <div class="max-w-3xl mx-auto space-y-6">
+    <header class="border-b border-slate-800 pb-4 flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-teal-400">CRUD - Gestión de Usuarios</h1>
+    </header>
+
+    <form action="/crear" method="POST" class="bg-slate-800 p-4 rounded-xl border border-slate-700/50 flex flex-col md:flex-row gap-3">
+      <input type="text" name="nombre" placeholder="Nombre completo" required class="bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-sm w-full text-white">
+      <input type="email" name="email" placeholder="Correo electrónico" required class="bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-sm w-full text-white">
+      <button type="submit" class="bg-teal-500 hover:bg-teal-600 text-slate-900 font-bold px-5 py-2 rounded-lg text-sm transition">Agregar</button>
+    </form>
+
+    <div class="bg-slate-800/50 border border-slate-700/50 rounded-xl overflow-hidden">
+      <table class="w-full text-left text-sm">
+        <thead class="bg-slate-800 text-slate-400 border-b border-slate-700">
+          <tr>
+            <th class="p-4">ID</th>
+            <th class="p-4">Nombre</th>
+            <th class="p-4">Email</th>
+            <th class="p-4 text-right">Acción</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-slate-800">
+          <% if (usuarios.length === 0) { %>
+            <tr><td colspan="4" class="p-4 text-center text-slate-500">No hay usuarios aún.</td></tr>
+          <% } %>
+          <% usuarios.forEach(u => { %>
+            <tr class="hover:bg-slate-800/30">
+              <td class="p-4 font-mono text-slate-400">#<%= u.id %></td>
+              <td class="p-4 text-white font-medium"><%= u.nombre %></td>
+              <td class="p-4 text-slate-400"><%= u.email %></td>
+              <td class="p-4 text-right">
+                <a href="/eliminar/<%= u.id %>" class="text-red-400 font-medium">Eliminar</a>
+              </td>
+            </tr>
+          <% }) %>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</body>
+</html>
