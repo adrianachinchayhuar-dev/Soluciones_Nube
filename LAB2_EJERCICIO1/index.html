@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adriana Chinchayhuara | Portafolio</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- FontAwesome CDN para Iconos -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-slate-900 text-slate-100 font-sans antialiased selection:bg-teal-500 selection:text-white">
+
+  <!-- Contenedor Principal -->
+  <div class="min-h-screen flex flex-col justify-between max-w-4xl mx-auto px-6 py-12">
+    
+    <!-- Encabezado / Hero Section -->
+    <header class="flex flex-col md:flex-row items-center justify-between gap-8 py-8 border-b border-slate-800">
+      <div class="space-y-4 text-center md:text-left">
+        <span class="bg-teal-500/10 text-teal-400 text-xs font-semibold uppercase tracking-wider px-3 py-1 rounded-full border border-teal-500/20">
+          Disponible para proyectos
+        </span>
+        <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight text-white">
+          ¡Hola! Soy <span class="text-teal-400">Adriana Chinchayhuara</span>
+        </h1>
+        <p class="text-lg text-slate-400 max-w-lg">
+          Desarrolladora de Software Junior. Me apasiona construir soluciones eficientes y aprender un poco de cada capa del stack: del backend a lo móvil.
+        </p>
+        
+        <!-- Enlaces a redes (se mantiene GitHub del código base) -->
+        <div class="flex justify-center md:justify-start gap-4 pt-2">
+          <a href="https://github.com" target="_blank" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-slate-300 hover:bg-teal-500 hover:text-white transition-all">
+            <i class="fa-brands fa-github text-lg"></i>
+          </a>
+          <a href="https://linkedin.com" target="_blank" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-slate-300 hover:bg-teal-500 hover:text-white transition-all">
+            <i class="fa-brands fa-linkedin-in text-lg"></i>
+          </a>
+          <a href="mailto:correo@ejemplo.com" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-slate-300 hover:bg-teal-500 hover:text-white transition-all">
+            <i class="fa-solid fa-envelope text-lg"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Avatar / Imagen -->
+      <div class="relative group shrink-0">
+        <div class="absolute -inset-0.5 bg-gradient-to-r from-teal-500 to-indigo-500 rounded-full blur opacity-50 group-hover:opacity-100 transition duration-300"></div>
+        <img src="foto-perfil.jpg" 
+            alt="Foto de Adriana Chinchayhuara" 
+            class="relative w-40 h-40 md:w-48 md:h-48 rounded-full object-cover border-2 border-slate-900 shadow-2xl">
+      </div>
+    </header>
+
+    <!-- Franja de Estadísticas -->
+    <section class="grid grid-cols-3 divide-x divide-slate-800 border-b border-slate-800 py-6 text-center">
+      <div>
+        <p class="text-2xl md:text-3xl font-bold text-white">222</p>
+        <p class="text-xs text-slate-400 mt-1">contribuciones / año</p>
+      </div>
+      <div>
+        <p class="text-2xl md:text-3xl font-bold text-white">9+</p>
+        <p class="text-xs text-slate-400 mt-1">repositorios públicos</p>
+      </div>
+      <div>
+        <p class="text-2xl md:text-3xl font-bold text-white">6</p>
+        <p class="text-xs text-slate-400 mt-1">tecnologías activas</p>
+      </div>
+    </section>
+
+    <!-- Sobre Mí -->
+    <section class="py-10 border-b border-slate-800">
+      <h2 class="text-xl font-bold text-white mb-4 flex items-center gap-2">
+        <i class="fa-solid fa-user text-teal-400"></i> ¿Quién soy?
+      </h2>
+      <p class="text-slate-400 leading-relaxed max-w-2xl">
+        Soy desarrolladora de software junior, en constante práctica con proyectos propios para reforzar lo que aprendo. 
+        Me gusta explorar distintos lenguajes y frameworks —de APIs en Python a apps móviles en Kotlin y Swift— y documentar cada laboratorio en GitHub. Busco mi primera oportunidad para seguir creciendo en un equipo real.
+      </p>
+    </section>
+
+    <!-- Habilidades / Skills -->
+    <section class="py-10 border-b border-slate-800">
+      <h2 class="text-xl font-bold text-white mb-6 flex items-center gap-2">
+        <i class="fa-solid fa-code text-teal-400"></i> Tecnologías & Habilidades
+      </h2>
+
+      <div class="space-y-4">
+        <div>
+          <p class="text-xs uppercase tracking-wider text-slate-400 mb-2 font-semibold">Lenguajes</p>
+          <div class="flex flex-wrap gap-2.5">
+            <span class="bg-slate-800 text-slate-300 px-3.5 py-1.5 rounded-lg text-sm border border-slate-700/50">JavaScript</span>
+            <span class="bg-slate-800 text-slate-300 px-3.5 py-1.5 rounded-lg text-sm border border-slate-700/50">Python</span>
+            <span class="bg-slate-800 text-slate-300 px-3.5 py-1.5 rounded-lg text-sm border border-slate-700/50">PHP</span>
+            <span class="bg-slate-800 text-slate-300 px-3.5 py-1.5 rounded-lg text-sm border border-slate-700/50">Kotlin</span>
+            <span class="bg-slate-800 text-slate-300 px-3.5 py-1.5 rounded-lg text-sm border border-slate-700/50">Swift</span>
+            <span class="bg-slate-800 text-slate-300 px-3.5 py-1.5 rounded-lg text-sm border border-slate-700/50">SQL</span>
+          </div>
+        </div>
+        <div>
+          <p class="text-xs uppercase tracking-wider text-slate-400 mb-2 font-semibold">Frameworks & Herramientas</p>
+          <div class="flex flex-wrap gap-2.5">
+            <span class="bg-slate-800 text-slate-300 px-3.5 py-1.5 rounded-lg text-sm border border-slate-700/50">Django</span>
+            <span class="bg-slate-800 text-slate-300 px-3.5 py-1.5 rounded-lg text-sm border border-slate-700/50">Node.js</span>
+            <span class="bg-slate-800 text-slate-300 px-3.5 py-1.5 rounded-lg text-sm border border-slate-700/50">HTML & CSS</span>
+            <span class="bg-slate-800 text-slate-300 px-3.5 py-1.5 rounded-lg text-sm border border-slate-700/50">Tailwind CSS</span>
+            <span class="bg-slate-800 text-slate-300 px-3.5 py-1.5 rounded-lg text-sm border border-slate-700/50">Git & GitHub</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proyectos Destacados -->
+    <section class="py-10">
+      <h2 class="text-xl font-bold text-white mb-6 flex items-center gap-2">
+        <i class="fa-solid fa-rocket text-teal-400"></i> Proyectos Destacados
+      </h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        
+        <!-- Proyecto 1 -->
+        <div class="bg-slate-800/50 border border-slate-700/50 rounded-xl p-6 hover:border-teal-500/50 transition-all group">
+          <h3 class="text-lg font-semibold text-white group-hover:text-teal-400 transition-colors">Sistema Web Interactivo</h3>
+          <p class="text-slate-400 text-sm mt-2">Plataforma desarrollada para la gestión y análisis de datos en tiempo real.</p>
+          <div class="flex gap-2 mt-4 text-xs font-mono text-teal-400">
+            <span>#HTML</span> <span>#Tailwind</span> <span>#JS</span>
+          </div>
+        </div>
+
+        <!-- Proyecto 2 -->
+        <div class="bg-slate-800/50 border border-slate-700/50 rounded-xl p-6 hover:border-teal-500/50 transition-all group">
+          <h3 class="text-lg font-semibold text-white group-hover:text-teal-400 transition-colors">API RESTful</h3>
+          <p class="text-slate-400 text-sm mt-2">Servicio backend optimizado para el manejo seguro de usuarios y transacciones.</p>
+          <div class="flex gap-2 mt-4 text-xs font-mono text-teal-400">
+            <span>#Python</span> <span>#Database</span> <span>#Render</span>
+          </div>
+        </div>
+
+        <!-- Proyecto 3: gestor-tareas-node -->
+        <div class="bg-slate-800/50 border border-slate-700/50 rounded-xl p-6 hover:border-teal-500/50 transition-all group">
+          <h3 class="text-lg font-semibold text-white group-hover:text-teal-400 transition-colors">gestor-tareas-node</h3>
+          <p class="text-slate-400 text-sm mt-2">Gestor de tareas construido en Node.js, con creación, edición y seguimiento de pendientes.</p>
+          <div class="flex gap-2 mt-4 text-xs font-mono text-teal-400">
+            <span>#NodeJS</span> <span>#JavaScript</span>
+          </div>
+        </div>
+
+        <!-- Proyecto 4: eventos-django -->
+        <div class="bg-slate-800/50 border border-slate-700/50 rounded-xl p-6 hover:border-teal-500/50 transition-all group">
+          <h3 class="text-lg font-semibold text-white group-hover:text-teal-400 transition-colors">eventos-django</h3>
+          <p class="text-slate-400 text-sm mt-2">Aplicación en Django para la gestión de eventos: registro de asistentes y control de cupos.</p>
+          <div class="flex gap-2 mt-4 text-xs font-mono text-teal-400">
+            <span>#Python</span> <span>#Django</span>
+          </div>
+        </div>
+
+        <!-- Proyecto 5: cinespoilers -->
+        <div class="bg-slate-800/50 border border-slate-700/50 rounded-xl p-6 hover:border-teal-500/50 transition-all group">
+          <h3 class="text-lg font-semibold text-white group-hover:text-teal-400 transition-colors">cinespoilers</h3>
+          <p class="text-slate-400 text-sm mt-2">App en Python que consulta una API de películas para mostrar sinopsis, reparto y calificaciones.</p>
+          <div class="flex gap-2 mt-4 text-xs font-mono text-teal-400">
+            <span>#Python</span> <span>#API</span>
+          </div>
+        </div>
+
+        <!-- Proyecto 6: EduTechAcademy -->
+        <div class="bg-slate-800/50 border border-slate-700/50 rounded-xl p-6 hover:border-teal-500/50 transition-all group">
+          <h3 class="text-lg font-semibold text-white group-hover:text-teal-400 transition-colors">EduTechAcademy</h3>
+          <p class="text-slate-400 text-sm mt-2">Plataforma educativa para Android desarrollada en Kotlin.</p>
+          <div class="flex gap-2 mt-4 text-xs font-mono text-teal-400">
+            <span>#Kotlin</span> <span>#Android</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Pie de página -->
+    <footer class="py-6 border-t border-slate-800 text-center text-slate-500 text-sm">
+      <p>© 2026 Adriana Chinchayhuara. Desplegado en Render.</p>
+    </footer>
+
+  </div>
+
+</body>
+</html>
